@@ -1,0 +1,591 @@
+date,gpu,store,price_usd,url
+2026-11-04,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-04,rtx-5060-8gb,Micro Center,499.99,https://www.microcenter.com/product/695971/gigabyte-nvidia-geforce-rtx-5060-windforce-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-04,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-04,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-04,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-04,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-04,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-04,rtx-5070-ti-16gb,Best Buy,1169.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-ti-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7J45/sku/6618883
+2026-11-04,rtx-5070-ti-16gb,Micro Center,1279.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-04,rtx-5070-ti-16gb,Newegg,1439.99,https://www.newegg.com/p/N82E16814932771
+2026-11-04,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-04,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-05,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-05,rtx-5060-8gb,Micro Center,499.99,https://www.microcenter.com/product/695971/gigabyte-nvidia-geforce-rtx-5060-windforce-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-05,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-05,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-05,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-05,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-05,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-05,rtx-5070-ti-16gb,Best Buy,1169.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-ti-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7J45/sku/6618883
+2026-11-05,rtx-5070-ti-16gb,Newegg,1439.99,https://www.newegg.com/p/N82E16814932771
+2026-11-05,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-05,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-06,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-06,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-06,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-06,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-06,rtx-5060-ti-16gb,Micro Center,749.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-06,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-06,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-06,rtx-5070-12gb,Micro Center,899.99,https://www.microcenter.com/product/690478/pny-nvidia-geforce-rtx-5070-overclocked-triple-fan-12gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-06,rtx-5070-12gb,Newegg,909.99,https://www.newegg.com/p/N82E16814932777
+2026-11-06,rtx-5070-ti-16gb,Best Buy,1500,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-06,rtx-5070-ti-16gb,Micro Center,1429.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-06,rtx-5070-ti-16gb,Newegg,1439.99,https://www.newegg.com/p/N82E16814932771
+2026-11-06,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-06,rtx-5080-16gb,Micro Center,2079.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-06,rtx-5080-16gb,Newegg,2099.99,https://www.newegg.com/p/N82E16814932754
+2026-11-07,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-07,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-07,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-07,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-07,rtx-5060-ti-16gb,Micro Center,749.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-07,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-07,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-07,rtx-5070-12gb,Micro Center,899.99,https://www.microcenter.com/product/690478/pny-nvidia-geforce-rtx-5070-overclocked-triple-fan-12gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-07,rtx-5070-12gb,Newegg,909.99,https://www.newegg.com/p/N82E16814932777
+2026-11-07,rtx-5070-ti-16gb,Best Buy,1500,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-07,rtx-5070-ti-16gb,Micro Center,1429.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-07,rtx-5070-ti-16gb,Newegg,1439.99,https://www.newegg.com/p/N82E16814932771
+2026-11-07,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-07,rtx-5080-16gb,Micro Center,2079.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-07,rtx-5080-16gb,Newegg,2099.99,https://www.newegg.com/p/N82E16814932754
+2026-11-08,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-08,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-08,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-08,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-08,rtx-5060-ti-16gb,Micro Center,749.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-08,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-08,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-08,rtx-5070-12gb,Newegg,909.99,https://www.newegg.com/p/N82E16814932777
+2026-11-08,rtx-5070-ti-16gb,Best Buy,1500,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-08,rtx-5070-ti-16gb,Micro Center,1429.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-08,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-08,rtx-5080-16gb,Micro Center,2079.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-09,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-09,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-09,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-09,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-09,rtx-5060-ti-16gb,Micro Center,749.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-09,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-09,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-09,rtx-5070-12gb,Newegg,909.99,https://www.newegg.com/p/N82E16814932777
+2026-11-09,rtx-5070-ti-16gb,Best Buy,1500,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-09,rtx-5070-ti-16gb,Micro Center,1429.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-09,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-09,rtx-5080-16gb,Micro Center,2079.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-10,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-10,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-10,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-10,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-10,rtx-5060-ti-16gb,Micro Center,749.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-10,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-10,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-10,rtx-5070-12gb,Newegg,909.99,https://www.newegg.com/p/N82E16814932777
+2026-11-10,rtx-5070-ti-16gb,Best Buy,1500,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-10,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-10,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-10,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-10,rtx-5080-16gb,Newegg,2099.99,https://www.newegg.com/p/N82E16814932754
+2026-11-11,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-11,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-11,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-11,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-11,rtx-5060-ti-16gb,Micro Center,749.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-11,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-11,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-11,rtx-5070-12gb,Newegg,909.99,https://www.newegg.com/p/N82E16814932777
+2026-11-11,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-11,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-11,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-11,rtx-5080-16gb,Micro Center,2079.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-12,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-12,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-12,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-12,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-12,rtx-5060-ti-16gb,Micro Center,749.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-12,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-12,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-12,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-12,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-12,rtx-5070-ti-16gb,Newegg,1439.99,https://www.newegg.com/p/N82E16814932771
+2026-11-12,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-12,rtx-5080-16gb,Micro Center,2079.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-12,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-13,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-13,rtx-5060-8gb,Micro Center,499.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-13,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-13,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-13,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-13,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-13,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-13,rtx-5070-12gb,Newegg,919.99,https://www.newegg.com/p/N82E16814932777
+2026-11-13,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-13,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-13,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-13,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-13,rtx-5080-16gb,Micro Center,2159.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-13,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-11-14,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-14,rtx-5060-8gb,Micro Center,499.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-14,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-14,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-14,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-14,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-14,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-14,rtx-5070-12gb,Newegg,919.99,https://www.newegg.com/p/N82E16814932777
+2026-11-14,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-14,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-14,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-14,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-14,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-14,rtx-5080-16gb,Micro Center,2159.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-14,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-11-15,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-15,rtx-5060-8gb,Micro Center,499.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-15,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-15,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-15,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-15,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-15,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-15,rtx-5070-12gb,Newegg,919.99,https://www.newegg.com/p/N82E16814932777
+2026-11-15,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-15,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-15,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-15,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-15,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-15,rtx-5080-16gb,Micro Center,2159.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-15,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-11-16,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-16,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-16,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-16,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-16,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-16,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-16,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-16,rtx-5070-12gb,Newegg,919.99,https://www.newegg.com/p/N82E16814932777
+2026-11-16,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-16,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-16,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-16,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-16,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-16,rtx-5080-16gb,Micro Center,2159.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-16,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-11-17,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-17,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-17,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-17,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-17,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-17,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-17,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-17,rtx-5070-12gb,Newegg,919.99,https://www.newegg.com/p/N82E16814932777
+2026-11-17,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-17,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-17,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-17,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-17,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-17,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-17,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-11-18,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-18,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-18,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-18,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-18,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-18,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-18,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-18,rtx-5070-12gb,Newegg,919.99,https://www.newegg.com/p/N82E16814932777
+2026-11-18,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-18,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-18,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-18,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-18,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-18,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-18,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-11-19,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-19,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-19,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-19,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-19,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-19,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-19,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-19,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-19,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-19,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-19,rtx-5070-ti-16gb,Micro Center,1479.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-19,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-19,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-19,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-19,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-20,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-20,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-20,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-20,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-20,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-20,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-20,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-20,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-20,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-20,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-20,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-20,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-20,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-20,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-20,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-21,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-21,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-21,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-21,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-21,rtx-5060-ti-16gb,Micro Center,789.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-21,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-21,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-21,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-21,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-21,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-21,rtx-5070-ti-16gb,Micro Center,1369.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-21,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-21,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-21,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-21,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-22,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-22,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-22,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-22,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-22,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-22,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-22,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-22,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-22,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-22,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-22,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-22,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-22,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-22,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-22,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-23,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-23,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-23,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-23,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-23,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-23,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-23,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-23,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-23,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-23,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-23,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-23,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-23,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-23,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-23,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-24,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-24,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-24,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-24,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-24,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-24,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-24,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-24,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-24,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-24,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-24,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-24,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-24,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-24,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-24,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-25,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-25,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-25,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-25,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-25,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-25,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-25,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-25,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-25,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-25,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-25,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-25,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-25,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-25,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-25,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-26,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-26,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-26,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-26,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-26,rtx-5060-ti-16gb,Micro Center,769.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-26,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-26,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-26,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-26,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-26,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-26,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-26,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-26,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-26,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-26,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-27,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-27,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-27,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-27,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-27,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-27,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-27,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-27,rtx-5070-12gb,Newegg,899.99,https://www.newegg.com/p/N82E16814932777
+2026-11-27,rtx-5070-ti-16gb,B&H,1479.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-27,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-27,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-27,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-27,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-27,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-27,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-28,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-28,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-28,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-28,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-28,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-28,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-28,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-28,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-28,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-28,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-11-28,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-28,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-28,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-29,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-29,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-29,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-29,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-29,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-29,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-29,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-29,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-29,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-29,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-29,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-29,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-29,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-11-30,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-11-30,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-30,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-11-30,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-11-30,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-30,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-11-30,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-11-30,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-11-30,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-11-30,rtx-5070-ti-16gb,Micro Center,1399.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-30,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-11-30,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-11-30,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-12-01,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-01,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-01,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-01,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-01,rtx-5060-ti-16gb,Micro Center,769.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-01,rtx-5060-ti-16gb,Newegg,789.99,https://www.newegg.com/p/N82E16814932790
+2026-12-01,rtx-5070-12gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-01,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-01,rtx-5070-ti-16gb,Best Buy,1479.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-01,rtx-5070-ti-16gb,Micro Center,1459.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-01,rtx-5080-16gb,Best Buy,1699.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-01,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-01,rtx-5080-16gb,Newegg,2199.99,https://www.newegg.com/p/N82E16814932754
+2026-12-02,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-02,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-02,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-02,rtx-5060-ti-16gb,Best Buy,789.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-02,rtx-5060-ti-16gb,Micro Center,769.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-02,rtx-5060-ti-16gb,Newegg,789.99,https://www.newegg.com/p/N82E16814932790
+2026-12-02,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-02,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-02,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-02,rtx-5070-ti-16gb,Micro Center,1459.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-02,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-02,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-02,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-12-03,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-03,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-03,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-03,rtx-5060-ti-16gb,Best Buy,789.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-03,rtx-5060-ti-16gb,Micro Center,769.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-03,rtx-5060-ti-16gb,Newegg,789.99,https://www.newegg.com/p/N82E16814932790
+2026-12-03,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-03,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-03,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-03,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-03,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-03,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-12-04,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-04,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-04,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-04,rtx-5060-ti-16gb,Best Buy,789.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-04,rtx-5060-ti-16gb,Micro Center,729.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-04,rtx-5060-ti-16gb,Newegg,789.99,https://www.newegg.com/p/N82E16814932790
+2026-12-04,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-04,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-04,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-04,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-04,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-04,rtx-5080-16gb,Newegg,2299.99,https://www.newegg.com/p/N82E16814932754
+2026-12-05,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-05,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-05,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-05,rtx-5060-ti-16gb,Best Buy,789.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-05,rtx-5060-ti-16gb,Micro Center,729.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-05,rtx-5060-ti-16gb,Newegg,789.99,https://www.newegg.com/p/N82E16814932790
+2026-12-05,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-05,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-05,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-05,rtx-5070-ti-16gb,Micro Center,1429.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-05,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-05,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-05,rtx-5080-16gb,Newegg,2179.99,https://www.newegg.com/p/N82E16814932754
+2026-12-06,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-06,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-06,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-06,rtx-5060-ti-16gb,Best Buy,789.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-06,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-06,rtx-5060-ti-16gb,Newegg,789.99,https://www.newegg.com/p/N82E16814932790
+2026-12-06,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-06,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-06,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-06,rtx-5070-ti-16gb,Micro Center,1429.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-06,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-06,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-06,rtx-5080-16gb,Newegg,2179.99,https://www.newegg.com/p/N82E16814932754
+2026-12-07,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-07,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-07,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-07,rtx-5060-ti-16gb,Best Buy,789.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-07,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-07,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-07,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-07,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-07,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-07,rtx-5070-ti-16gb,Micro Center,1429.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-07,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-07,rtx-5080-16gb,Micro Center,2179.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-07,rtx-5080-16gb,Newegg,2179.99,https://www.newegg.com/p/N82E16814932754
+2026-12-10,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-10,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-10,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-10,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-10,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-10,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-10,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-10,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-10,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-10,rtx-5070-ti-16gb,Micro Center,1429.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-10,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-10,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-10,rtx-5080-16gb,Newegg,2179.99,https://www.newegg.com/p/N82E16814932754
+2026-12-11,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-11,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-11,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-11,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-11,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-11,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-11,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-11,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-11,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-11,rtx-5070-ti-16gb,Micro Center,1329.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-11,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-11,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-11,rtx-5080-16gb,Newegg,2179.99,https://www.newegg.com/p/N82E16814932754
+2026-12-12,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-12,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-12,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-12,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-12,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-12,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-12,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-12,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-12,rtx-5070-ti-16gb,Best Buy,1399.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-12,rtx-5070-ti-16gb,Micro Center,1329.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-12,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-12-12,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-12,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-12,rtx-5080-16gb,Newegg,2179.99,https://www.newegg.com/p/N82E16814932754
+2026-12-13,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-13,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-13,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-13,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-13,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-13,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-13,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-13,rtx-5070-ti-16gb,Best Buy,1399.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-13,rtx-5070-ti-16gb,Micro Center,1329.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-13,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-12-13,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-13,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-13,rtx-5080-16gb,Newegg,2179.99,https://www.newegg.com/p/N82E16814932754
+2026-12-14,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-14,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-14,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-14,rtx-5060-ti-16gb,Micro Center,829.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-14,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-14,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-14,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-14,rtx-5070-ti-16gb,Best Buy,1399.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-14,rtx-5070-ti-16gb,Micro Center,1329.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-14,rtx-5070-ti-16gb,Newegg,1549.99,https://www.newegg.com/p/N82E16814932771
+2026-12-14,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-14,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-14,rtx-5080-16gb,Newegg,2179.99,https://www.newegg.com/p/N82E16814932754
+2026-12-15,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-15,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-15,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-15,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-15,rtx-5060-ti-16gb,Micro Center,769.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-15,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-15,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-15,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-15,rtx-5070-ti-16gb,Micro Center,1329.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-15,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-15,rtx-5080-16gb,Micro Center,1879.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-15,rtx-5080-16gb,Newegg,1949.99,https://www.newegg.com/p/N82E16814932754
+2026-12-16,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-16,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-16,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-16,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-16,rtx-5060-ti-16gb,Micro Center,769.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-16,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-16,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-16,rtx-5070-ti-16gb,B&H,1699,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-16,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-16,rtx-5070-ti-16gb,Micro Center,1329.99,https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-16,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-16,rtx-5080-16gb,Micro Center,1879.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-16,rtx-5080-16gb,Newegg,1949.99,https://www.newegg.com/p/N82E16814932754
+2026-12-17,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-17,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-17,rtx-5060-8gb,Newegg,499.99,https://www.newegg.com/p/N82E16814932804
+2026-12-17,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-17,rtx-5060-ti-16gb,Micro Center,769.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-17,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-17,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-17,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-17,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-17,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-17,rtx-5080-16gb,Micro Center,1879.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-17,rtx-5080-16gb,Newegg,1999.99,https://www.newegg.com/p/N82E16814932754
+2026-12-18,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-18,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-18,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-18,rtx-5060-ti-16gb,Micro Center,769.99,https://www.microcenter.com/product/694739/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-18,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-18,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-18,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-18,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-18,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-18,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-19,rtx-5060-8gb,Best Buy,459.99,https://www.bestbuy.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8g-graphics-card-8gb-128-bit-gddr7-pcie-5-0-windforce-cooling-system-black/J3ZW9X7388/sku/6632708
+2026-12-19,rtx-5060-8gb,Micro Center,529.99,https://www.microcenter.com/product/694757/msi-nvidia-geforce-rtx-5060-ventus-2x-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-19,rtx-5060-ti-16gb,Best Buy,799.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16g-gddr7-pci-express-5-0-graphics-card-black/6629363
+2026-12-19,rtx-5060-ti-16gb,Micro Center,849.99,https://www.microcenter.com/product/694811/pny-nvidia-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
+2026-12-19,rtx-5060-ti-16gb,Newegg,829.99,https://www.newegg.com/p/N82E16814932790
+2026-12-19,rtx-5070-12gb,Best Buy,899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-pci-express-5-0-graphics-card-black/J3ZW9X7CCH/sku/6621265
+2026-12-19,rtx-5070-ti-16gb,B&H,1499.99,https://www.bhphotovideo.com/c/product/1874643-REG/pny_vcg5070t16tfxpb1_o_geforce_rtx_5070_ti.html
+2026-12-19,rtx-5070-ti-16gb,Best Buy,1499.99,https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5070-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/6620367
+2026-12-19,rtx-5080-16gb,Best Buy,1899.99,https://www.bestbuy.com/product/gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16g-gddr7-pci-express-5-0-graphics-card-black/6616102
+2026-12-19,rtx-5080-16gb,Micro Center,1979.99,https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=191
